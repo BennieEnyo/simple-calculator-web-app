@@ -3,9 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="src/css/styles.css">
 </head>
 <body>
-  Hello World!
+  <div class="calculator-container">
+    <h1>Simple Calculator</h1>
+    
+    <div class="input-group">
+      <label for="firstNumber">First Number:</label>
+      <input type="text" id="firstNumber" placeholder="Enter first number">
+    </div>
+    
+    <div class="input-group">
+      <label for="secondNumber">Second Number:</label>
+      <input type="text" id="secondNumber" placeholder="Enter second number">
+    </div>
+    
+    <div class="button-group">
+      <button id="addBtn" class="operator-btn">+</button>
+      <button id="subtractBtn" class="operator-btn">−</button>
+      <button id="multiplyBtn" class="operator-btn">×</button>
+      <button id="divideBtn" class="operator-btn">÷</button>
+    </div>
+    
+    <div class="result-section">
+      <p id="resultDisplay">Result: 0</p>
+      <p id="errorDisplay" class="error-message"></p>
+    </div>
+  </div>
+  
+  <script src="src/js/script.js"></script>
 </body>
 </html>
